@@ -1,6 +1,6 @@
 breathe>=4.9.1
 colorama
-docutils==0.16
+docutils==0.23.1
 sphinx>=3.5.1
 sphinx_rtd_theme
 sphinx-tabs
